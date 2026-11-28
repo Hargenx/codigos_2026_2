@@ -1,0 +1,7 @@
+RELATORIO DE NOTAS
+--------------------------------
+Raphael: 6.70 | Aprovado
+Andrei: 8.00 | Aprovado
+Andre Sobral: 4.25 | Reprovado
+--------------------------------
+Total de alunos: 3
