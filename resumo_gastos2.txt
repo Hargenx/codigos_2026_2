@@ -1,0 +1,3 @@
+Alimentacao: R$ 78.0
+Transporte: R$ 30.0
+Lazer: R$ 60.0

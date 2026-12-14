@@ -1,0 +1,5 @@
+Alimentacao;45.50
+Transporte;18.00
+Alimentacao;32.50
+Lazer;60.00
+Transporte;12.00
